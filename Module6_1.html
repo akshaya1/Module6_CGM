@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Navigation Bar</title>
+<style>
+    body{
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+    }
+
+    /* NAVBAR */
+    .navbar{
+        background: #333;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: white;
+    }
+
+    .logo{
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .nav-links a{
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    .nav-links a:hover{
+        color: #00eaff;
+    }
+
+    /* MOBILE MENU ICON */
+    .menu-icon{
+        display: none;
+        font-size: 26px;
+        cursor: pointer;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px){
+        .nav-links{
+            display: none;
+            flex-direction: column;
+            background: #222;
+            position: absolute;
+            top: 60px;
+            right: 0;
+            width: 200px;
+            padding: 20px;
+        }
+
+        .nav-links a{
+            margin: 10px 0;
+        }
+
+        .menu-icon{
+            display: block;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">MyWebsite</div>
+
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+    <div class="nav-links" id="menu">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<script>
+    function toggleMenu(){
+        const menu = document.getElementById("menu");
+        if(menu.style.display === "flex"){
+            menu.style.display = "none";
+        } else {
+            menu.style.display = "flex";
+        }
+    }
+</script>
+
+</body>
+</html>

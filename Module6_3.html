@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Section</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+    }
+
+    /* About Section */
+    .about-section {
+        width: 100%;
+        padding: 60px 10%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        background: white;
+    }
+
+    .about-text {
+        flex: 1;
+    }
+
+    .about-text h2 {
+        font-size: 36px;
+        margin-bottom: 15px;
+        color: #333;
+    }
+
+    .about-text p {
+        font-size: 18px;
+        line-height: 1.6;
+        color: #555;
+    }
+
+    .about-image {
+        flex: 1;
+    }
+
+    .about-image img {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .about-section {
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<!-- ABOUT SECTION -->
+<div class="about-section">
+    <div class="about-text">
+        <h2>About Us</h2>
+        <p>
+            We are a passionate team dedicated to providing the best solutions
+            for our clients. Our goal is to deliver high-quality products that
+            make a real difference. With years of experience and a strong
+            commitment to excellence, we ensure that every project is handled
+            with care and professionalism.
+        </p>
+    </div>
+
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="About Image">
+    </div>
+</div>
+
+</body>
+</html>
